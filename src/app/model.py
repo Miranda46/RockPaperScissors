@@ -19,7 +19,7 @@ def get_model(weights_path: str) -> YOLO:
 def predict_rps(model: YOLO, image_bytes: bytes) -> tuple[str, float]:
     """Predecir piedra, papel o tijera en una imagen dada."""
     image = convert_bytes_to_image(image_bytes)
-    results = model.predict(source=image, imgsz=640, conf=0.1, verbose=True)
+    results = model.predict(source=image, imgsz=640, conf=0.01, verbose=True)
     
     # Sin detecciones
     if not results or not results[0].boxes:
