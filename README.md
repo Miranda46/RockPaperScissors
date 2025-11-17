@@ -4,20 +4,6 @@
 * Felipe Miranda (miranda46)
 
 
-## Clonar el repositorio
-Para clonar este repositorio, ejecuta el siguiente comando en tu terminal:
-
-```bash
-git clone https://github.com/Miranda46/RockPaperScissors
-```
-
-## Obtener datos
-# Servidor de Piedra, Papel o tijera
-
-## Colaboradores
-* Felipe Miranda (miranda46)
-
-
 ## Estructura del Proyecto
 
 ```
