@@ -11,6 +11,55 @@ Para clonar este repositorio, ejecuta el siguiente comando en tu terminal:
 git clone https://github.com/Miranda46/RockPaperScissors
 ```
 
+## Obtener datos
+# Servidor de Piedra, Papel o tijera
+
+## Colaboradores
+* Felipe Miranda (miranda46)
+
+
+## Estructura del Proyecto
+
+```
+rock-paper-scissors-eval/
+├── data/                    # Datos de entrenamiento y validación (imágenes y etiquetas)
+├── src/
+│   ├── app/                # Aplicación API
+│   │   ├── main.py        # Punto de entrada de la API (endpoints y configuración)
+│   │   ├── model.py       # Carga y gestión del modelo YOLO
+│   │   └── utils.py       # Funciones auxiliares para procesamiento
+│   ├── train/             # Módulo de entrenamiento
+│   │   ├── train.py       # Script para entrenar el modelo YOLOv8
+│   │   └── data.yaml      # Configuración de dataset (clases y rutas)
+│   └── inference/         # Módulo de inferencia
+│       └── predict.py     # Script para realizar predicciones locales
+├── weights/
+│   └── best.pt           # Pesos del modelo entrenado
+├── Dockerfile            # Configuración para contenedor Docker
+├── requirements.txt      # Dependencias del proyecto
+├── README.md            # Documentación del proyecto
+└── tests/
+    └── test_api.py      # Pruebas unitarias de la API
+```
+
+## Clonar el repositorio
+Para clonar este repositorio, ejecuta el siguiente comando en tu terminal:
+
+```bash
+git clone https://github.com/Miranda46/RockPaperScissors
+```
+
+## Obtener datos
+Para entrenar YOLOv8, los datos deben estar organizados de la siguiente manera:
+
+```
+data/
+├── test/
+├── train/
+└── valid/
+```
+(16-10-2025) Puedes descargar el dataset desde [Roboflow Universe](https://universe.roboflow.com/roboflow-58fyf/rock-paper-scissors-sxsw).
+
 ## Instalar
 Para instalar `uv`, ejecuta el siguiente comando en tu terminal:
 
