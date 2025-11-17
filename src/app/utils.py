@@ -10,7 +10,7 @@ def reason_mapper(winner_gesture):
     if winner_gesture == 'Empate':
         return 'Ambos jugadores eligieron lo mismo.'
     else: 
-        return f"{winner_gesture.title()} vence a {rules(winner_gesture).title}."
+        return f"{winner_gesture.title()} vence a {rules[winner_gesture].title}."
         
 def determine_winner(gesture_a, gesture_b) -> tuple[str, str]:
     """
