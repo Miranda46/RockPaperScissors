@@ -10,7 +10,7 @@ RUN apt-get update && apt-get install -y \
 
 COPY pyproject.toml .
 RUN ["pip", "install", "--no-cache-dir", "--upgrade", "uv"]
-RUN ["uv", "sync"]
+RUN ["uv", "sync", "-v"]
 
 FROM base AS server
 
