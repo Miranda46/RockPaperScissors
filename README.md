@@ -114,3 +114,9 @@ Corre el servicio (la flag -d para correr en segundo plano)
 ```bash
 sudo docker compose up -d 
 ```
+## Tests
+Para correr tests usa 
+
+```bash
+pytest tests/test_api.py -v
+```
