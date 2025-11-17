@@ -1,0 +1,14 @@
+[project]
+name = "rock-paper-scissors"
+version = "0.1.0"
+description = "rock-paper-scissors API"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "dotenv>=0.9.9",
+    "fastapi>=0.121.2",
+    "opencv-python-headless>=4.12.0.88",
+    "python-multipart>=0.0.20",
+    "ultralytics>=8.3.228",
+    "uvicorn>=0.38.0",
+]
