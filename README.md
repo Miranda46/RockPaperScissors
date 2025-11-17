@@ -91,7 +91,7 @@ Usando el archivo .env podrás configurar:
 * `THRESHOLD`: el umbral de confianza del modelo (por defecto este es 0.4).
 * `API_PORT`: Puerto para correr la API
 
-Construye el servicio
+Construye el servicio (este proceso puede tomar un rato)
 ```bash
 sudo docker compose build
 ```
@@ -100,6 +100,18 @@ Corre el servicio (la flag -d para correr en segundo plano)
 ```bash
 sudo docker compose up -d 
 ```
+
+### API Endpoints
+
+#### `/play`
+**Método:** `POST`
+
+**Descripción:** Recibe dos imágenes (una por cada jugador) que muestran gestos de piedra, papel o tijera, predice el gesto en cada imagen usando un modelo YOLOv8, determina el ganador y retorna los resultados.
+
+**Parámetros de entrada:**
+- `player_a`: Archivo de imagen (multipart/form-data)
+- `player_b`: Archivo de imagen (multipart/form-data)
+
 ## Tests
 Para correr tests usa 
 
