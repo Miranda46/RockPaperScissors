@@ -74,12 +74,12 @@ recuerda entrenar anteriormente el modelo.
 
 Corre el comando
 ```bash
-uv run src/inference/infer.py <path/a/tu/imagen>
+uv run src/inference/predict.py <path/a/tu/imagen>
 ```
 
 ejemplo:
 ```bash
-uv run src/inference/infer.py tests/assets/scissors.png
+uv run src/inference/predict.py tests/assets/scissors.png
 ```
 
 ## Despliegue:
